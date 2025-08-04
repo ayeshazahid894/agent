@@ -1,0 +1,112 @@
+/* style.css */
+
+/* App background and font */
+.stApp {
+    background-color: #ffffff;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Title */
+h1 {
+    color: #1a4d2e !important;  /* Dark green */
+    font-weight: bold;
+}
+
+/* User chat message */
+.stChatMessage.user {
+    background-color: #ffffff;
+    color: #003366;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* Assistant chat message */
+.stChatMessage.assistant {
+    background-color: #ffffff;
+    color: #0b3d0b;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+/* Input text field */
+input[type="text"] {
+    color: #000000 !important;
+    background-color: #ffffff;
+    border-radius: 6px;
+}
+
+/* Optional scrollbar styling */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #313a44;
+}
+::-webkit-scrollbar-thumb {
+    background-color: #cccccc;
+    border-radius: 4px;
+}
+/* style.css */
+
+/* App background and font */
+.stApp {
+    background-color: #ffffff;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Title */
+h1 {
+    color: #4283ab !important;  /* Dark green */
+    font-weight: bold;
+}
+
+/* User chat message */
+.stChatMessage.user {
+    background-color: #ffffff;
+    color: #003366;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* Assistant chat message */
+.stChatMessage.assistant {
+    background-color: #ffffff;
+    color: #0b3d0b;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+/* Input text field */
+input[type="text"] {
+    color: #000000 !important;
+    background-color: #ffffff;
+    border-radius: 6px;
+}
+
+/* Optional scrollbar styling */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #ffffff;
+}
+::-webkit-scrollbar-thumb {
+    background-color: #cccccc;
+    border-radius: 4px;
+}
